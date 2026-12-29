@@ -43,21 +43,15 @@ Keep the objective distinct from the learning activity. A flashcard may test one
 
 Follow [Learn Factory](https://github.com/JohannesKnecht/learn_factory) for lesson design and [Flashcard Creation](https://github.com/JohannesKnecht/flashcard_creation) for recall cards.
 
-### 5. Use the graph to choose the next learning step
+### 5. Represent valid learning paths
 
-A learner can begin at a foundation or at an objective whose prerequisites are already established. If a desired objective is not ready, identify its missing prerequisites. A valid path may offer multiple ready objectives rather than a fixed sequence for every learner.
+A path from foundations to a target objective must respect its prerequisite edges. Several independent objectives can occupy the same position in a partial ordering; the graph does not prescribe a single fixed course sequence.
 
-Use evidence from learning activities or appropriate placement checks to decide whether prior knowledge is sufficient. Do not mark an entire prerequisite chain as mastered merely because one advanced question was answered correctly. Return to a prerequisite if later practice reveals a gap.
-
-Treat a prerequisite edge as a readiness condition, not simply a completion condition. A dependent objective becomes ready when its required foundations are sufficiently consolidated in long-term memory and can be retrieved or applied with little conscious effort. The aim is to reserve working-memory capacity for the novel concept. Use evidence from spaced retrieval and spaced skill practice to track durable mastery. Previously completed nodes with weak retention may need reinforcement before a dependent objective is introduced. Keep readiness specific to the required foundations; unrelated due reviews do not automatically block progression.
-
-Select new material from available objectives and schedule review of previously learned material according to individual performance. Mix eligible topics where useful, without violating their prerequisites.
+The graph supplies dependency information, not a decision about when an individual learner may begin an objective. Use [Prerequisite Check](https://github.com/JohannesKnecht/prerequisite_check) to discover and verify those dependencies when building the graph.
 
 ### 6. Keep knowledge structure separate from individual progress
 
-The graph describes the shared learning dependencies. Individual progress describes how well a particular learner has demonstrated or retained each objective.
-
-Track introduction, independent practice and recall or review separately where they measure different things. Do not confuse an available node, a viewed lesson and a mastered skill.
+The graph describes shared learning dependencies. Individual progress describes how well a particular learner has demonstrated or retained each objective. Keep scheduling, memory estimates and mastery thresholds outside the shared graph. The [OSBLP learning progression policy](https://github.com/JohannesKnecht/OpenScienceBasedLearningPlatform/blob/main/docs/learning-progression.md) defines how the application uses the graph and individual evidence to select new learning material.
 
 ## Building and maintaining the graph
 
@@ -73,7 +67,7 @@ Track introduction, independent practice and recall or review separately where t
 
 - Does every node have one clear objective?
 - Is each prerequisite genuinely necessary?
-- Are foundational ideas available before their first use, with durable and sufficiently fluent retrieval or application?
+- Are foundational ideas represented before their first use?
 - Are graph references valid and required edges acyclic?
 - Can a learner follow an entire path without encountering an untaught concept?
 - Does the graph support multiple valid learning paths?

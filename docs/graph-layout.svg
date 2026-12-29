@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="600" viewBox="0 0 1080 600" role="img" aria-labelledby="graph-title graph-desc">
+  <title id="graph-title">Knowledge graph: grouped dependency map</title>
+  <desc id="graph-desc">Three subject areas run from top to bottom. In A, A1 branches to A2 and A3; both lead to A4. In B, B1 leads to B2 and then B3. A3 also leads to B3 across the area boundary. In C, C1 leads to C2 and then C3.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M1 1 L7 4 L1 7" fill="none" stroke="#698b81" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+    <marker id="cross-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M1 1 L7 4 L1 7" fill="none" stroke="#207365" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/></marker>
+  </defs>
+  <rect x="1" y="1" width="1078" height="598" rx="26" fill="#fafcfb" stroke="#d7e3de"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="22" y="22" width="340" height="530" rx="18" fill="#e8f4ef" stroke="#d3e2dd"/>
+    <rect x="40" y="40" width="304" height="66" rx="13" fill="#ffffff" stroke="#c6d9d3"/>
+    <text x="192" y="62" fill="#307565" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="2">AREA A</text>
+    <text x="192" y="84" fill="#203f37" text-anchor="middle" font-size="17" font-weight="700">Foundations and branches</text>
+    <rect x="370" y="22" width="340" height="530" rx="18" fill="#edf5f2" stroke="#d3e2dd"/>
+    <rect x="388" y="40" width="304" height="66" rx="13" fill="#ffffff" stroke="#c6d9d3"/>
+    <text x="540" y="62" fill="#307565" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="2">AREA B</text>
+    <text x="540" y="84" fill="#203f37" text-anchor="middle" font-size="17" font-weight="700">Connected concepts</text>
+    <rect x="718" y="22" width="340" height="530" rx="18" fill="#edf3f7" stroke="#d3e2dd"/>
+    <rect x="736" y="40" width="304" height="66" rx="13" fill="#ffffff" stroke="#c6d9d3"/>
+    <text x="888" y="62" fill="#307565" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="2">AREA C</text>
+    <text x="888" y="84" fill="#203f37" text-anchor="middle" font-size="17" font-weight="700">Independent path</text>
+    <g fill="none" stroke="#698b81" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)">
+      <path d="M192 218 V233 Q192 246 178 246 H122 Q108 246 108 260 V280"/>
+      <path d="M192 218 V233 Q192 246 206 246 H262 Q276 246 276 260 V280"/>
+      <path d="M108 371 V386 Q108 399 123 399 H177 Q192 399 192 414 V447"/>
+      <path d="M276 371 V386 Q276 399 261 399 H207 Q192 399 192 414 V447"/>
+      <path d="M540 218 V280"/>
+      <path d="M540 371 V447"/>
+      <path d="M888 218 V280"/>
+      <path d="M888 371 V447"/>
+    </g>
+    <path d="M300 308 H322 Q338 308 338 324 V427 Q338 443 354 443 H456 Q472 443 472 459 V475 H512" fill="none" stroke="#207365" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#cross-arrow)"/>
+    <circle cx="192" cy="155" r="26" fill="#ffffff" stroke="#97baae" stroke-width="1.8"/>
+    <circle cx="192" cy="155" r="21.5" fill="#daeee6"/>
+    <text x="192" y="160" font-size="15" font-weight="700" text-anchor="middle" fill="#244c42">A1</text>
+    <text x="192" y="203" font-size="16" font-weight="600" text-anchor="middle" fill="#23403a">Foundation A1</text>
+    <circle cx="108" cy="308" r="26" fill="#ffffff" stroke="#97baae" stroke-width="1.8"/>
+    <circle cx="108" cy="308" r="21.5" fill="#daeee6"/>
+    <text x="108" y="313" font-size="15" font-weight="700" text-anchor="middle" fill="#244c42">A2</text>
+    <text x="108" y="356" font-size="16" font-weight="600" text-anchor="middle" fill="#23403a">Concept A2</text>
+    <circle cx="276" cy="308" r="26" fill="#ffffff" stroke="#97baae" stroke-width="1.8"/>
+    <circle cx="276" cy="308" r="21.5" fill="#daeee6"/>
+    <text x="276" y="313" font-size="15" font-weight="700" text-anchor="middle" fill="#244c42">A3</text>
+    <text x="276" y="356" font-size="16" font-weight="600" text-anchor="middle" fill="#23403a">Concept A3</text>
+    <circle cx="192" cy="475" r="26" fill="#ffffff" stroke="#97baae" stroke-width="1.8"/>
+    <circle cx="192" cy="475" r="21.5" fill="#daeee6"/>
+    <text x="192" y="480" font-size="15" font-weight="700" text-anchor="middle" fill="#244c42">A4</text>
+    <text x="192" y="523" font-size="16" font-weight="600" text-anchor="middle" fill="#23403a">Objective A4</text>
+    <circle cx="540" cy="155" r="26" fill="#ffffff" stroke="#97baae" stroke-width="1.8"/>
+    <circle cx="540" cy="155" r="21.5" fill="#daeee6"/>
+    <text x="540" y="160" font-size="15" font-weight="700" text-anchor="middle" fill="#244c42">B1</text>
+    <text x="540" y="203" font-size="16" font-weight="600" text-anchor="middle" fill="#23403a">Foundation B1</text>
+    <circle cx="540" cy="308" r="26" fill="#ffffff" stroke="#97baae" stroke-width="1.8"/>
+    <circle cx="540" cy="308" r="21.5" fill="#daeee6"/>
+    <text x="540" y="313" font-size="15" font-weight="700" text-anchor="middle" fill="#244c42">B2</text>
+    <text x="540" y="356" font-size="16" font-weight="600" text-anchor="middle" fill="#23403a">Concept B2</text>
+    <circle cx="540" cy="475" r="26" fill="#ffffff" stroke="#97baae" stroke-width="1.8"/>
+    <circle cx="540" cy="475" r="21.5" fill="#daeee6"/>
+    <text x="540" y="480" font-size="15" font-weight="700" text-anchor="middle" fill="#244c42">B3</text>
+    <text x="540" y="523" font-size="16" font-weight="600" text-anchor="middle" fill="#23403a">Objective B3</text>
+    <circle cx="888" cy="155" r="26" fill="#ffffff" stroke="#97baae" stroke-width="1.8"/>
+    <circle cx="888" cy="155" r="21.5" fill="#daeee6"/>
+    <text x="888" y="160" font-size="15" font-weight="700" text-anchor="middle" fill="#244c42">C1</text>
+    <text x="888" y="203" font-size="16" font-weight="600" text-anchor="middle" fill="#23403a">Foundation C1</text>
+    <circle cx="888" cy="308" r="26" fill="#ffffff" stroke="#97baae" stroke-width="1.8"/>
+    <circle cx="888" cy="308" r="21.5" fill="#daeee6"/>
+    <text x="888" y="313" font-size="15" font-weight="700" text-anchor="middle" fill="#244c42">C2</text>
+    <text x="888" y="356" font-size="16" font-weight="600" text-anchor="middle" fill="#23403a">Concept C2</text>
+    <circle cx="888" cy="475" r="26" fill="#ffffff" stroke="#97baae" stroke-width="1.8"/>
+    <circle cx="888" cy="475" r="21.5" fill="#daeee6"/>
+    <text x="888" y="480" font-size="15" font-weight="700" text-anchor="middle" fill="#244c42">C3</text>
+    <text x="888" y="523" font-size="16" font-weight="600" text-anchor="middle" fill="#23403a">Objective C3</text>
+    <path d="M28 577 H64" fill="none" stroke="#698b81" stroke-width="2" marker-end="url(#arrow)"/>
+    <text x="79" y="582" font-size="14" fill="#294b42">Prerequisite</text>
+    <path d="M235 577 H271" fill="none" stroke="#207365" stroke-width="2.7" marker-end="url(#cross-arrow)"/>
+    <text x="286" y="582" font-size="14" fill="#294b42">Prerequisite across areas</text>
+    <text x="1050" y="582" font-size="14" fill="#48655c" text-anchor="end">Foundations above dependent concepts</text>
+  </g>
+</svg>

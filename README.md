@@ -53,6 +53,21 @@ The graph supplies dependency information, not a decision about when an individu
 
 The graph describes shared learning dependencies. Individual progress describes how well a particular learner has demonstrated or retained each objective. Keep scheduling, memory estimates and mastery thresholds outside the shared graph. The [OSBLP learning progression policy](https://github.com/JohannesKnecht/OpenScienceBasedLearningPlatform/blob/main/docs/learning-progression.md) defines how the application uses the graph and individual evidence to select new learning material.
 
+## Visual layout
+
+![Example dependency map with three topic areas, top-to-bottom paths, branching and a cross-area dependency](docs/graph-layout.svg)
+
+A knowledge graph should be easy to navigate at a glance, not just structurally correct. Use a grouped, directional map as the default visual reference.
+
+- **Group related concepts into lanes or regions.** Use clear area headings and restrained background tints. A group is navigation and organization, not a prerequisite.
+- **Lay out dependencies from top to bottom.** Place foundational concepts first and dependent objectives below them. Allow paths to branch and merge rather than forcing everything into a single chain.
+- **Make nodes easy to recognize.** Use compact visual markers, short labels and consistent spacing. Optional simple concept icons can improve recognition without replacing text.
+- **Show the direction of every required edge.** Keep lines unobtrusive, avoid crossings where possible, and distinguish cross-area links visually without changing their meaning.
+- **Keep the overview readable.** For larger graphs, support pan and zoom, search and jumping to a topic area. Selecting a node can highlight its prerequisites and downstream connections while dimming unrelated edges. Offer a focused path view and an accessible list or text alternative.
+- **Separate presentation from meaning.** Position, color, group membership and transient selection do not create dependencies. Personal progress and availability can be displayed as an optional overlay, but do not change the underlying graph. Never rely on color alone to communicate a meaningful state.
+
+The illustration uses abstract nodes and demonstrates a reusable layout, not a prescribed subject or curriculum.
+
 ## Building and maintaining the graph
 
 - Start from clearly defined objectives and add their necessary foundations.
